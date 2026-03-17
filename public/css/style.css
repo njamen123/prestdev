@@ -1,0 +1,91 @@
+/* FORM CONTAINER */
+.form-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 30px 25px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+.form-container h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+    color: #0046b8;
+}
+
+.form-container input,
+.form-container select,
+.form-container button {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+    outline: none;
+    border-color: #0046b8;
+}
+
+.form-container button {
+    background-color: #0046b8;
+    color: white;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.form-container button:hover {
+    background-color: #0066ff;
+}
+
+.form-container p {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.form-container p a {
+    color: #0046b8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.form-container p a:hover {
+    text-decoration: underline;
+}
+
+/* ERROR MESSAGE */
+.error {
+    color: #ff4757;
+    background-color: #ffe5e5;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* SUCCESS MESSAGE */
+.success {
+    color: #2ed573;
+    background-color: #e6ffee;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:480px){
+    .form-container {
+        margin: 50px 15px;
+        padding: 20px 15px;
+    }
+}
